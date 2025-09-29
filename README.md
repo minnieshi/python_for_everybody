@@ -1,6 +1,14 @@
 # python_for_everybody
 save assignment code from this course: https://www.coursera.org/specializations/python
 
+```text
+hint
+wmt5BAT7cqh_zmg5pn
+
+last is pee
+rev bash
+```
+
 # notes for repo
 …or create a new repository on the command line
 ```bash
